@@ -24,7 +24,7 @@ Probably you will be one of the experienced guys on the team, so you will be men
 ## Where will you do that?
 
 We have our headquarter in Leipzig but we also have open positions in Hamburg, Munich and Efurt. All our buildings are in the city center with really good connections and nice places around. 
-![](https://www.instagram.com/p/BwrFvMxHiY5/)
+![](https://media.glassdoor.com/l/0e/66/1f/24/apppsfactory-team-2018.jpg)
 
 ## How will you do that?
 
