@@ -19,6 +19,7 @@ If you have family, it will be already with you, always with the support of Apps
 
 Probably you will be one of the experienced guys on the team, so you will be mentoring other developers that, like you in the beginning, are new in the company. You will have found your place on the team, you will have identified what more you like and there will be people listening for your new ideas. At this point you will have already started a new project and will be eager to learn some new technology or framework to face the new challenge
 
+![](https://media.giphy.com/media/Wsju5zAb5kcOfxJV9i/giphy.gif)
 ## How will you do that?
 
 You will be part of a mid-size team with backend, iOS, Android developers, QA and one project managers. In most of the cases we think that Agile environment is the best way to work but it also depend on the project.
